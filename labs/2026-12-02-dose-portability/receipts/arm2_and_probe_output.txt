@@ -1,0 +1,37 @@
+Dose-portability gauge — receipts
+=================================
+
+arm2.py (code/) stdout, 2026-12-02, orrery venv /opt/ws-venvs/ml, CPU,
+float32; levers seeded as in arm 1; transfer pairs seeded rng(3), 300
+pairs/site. Version note: v2 rerun with a single margin convention across
+both arms (logit(top) − logit(alt)); supersedes the draft arm-2 console
+capture from the first session run.
+
+blk1 euclid solved=263/300 med_abs_err=0.648 signflip=0.137 overshoot2x=0.186
+blk1 geo    solved=300/300 med_abs_err=0.087 signflip=0.000 overshoot2x=0.000
+emb  euclid solved=250/300 med_abs_err=0.584 signflip=0.172 overshoot2x=0.108
+emb  geo    solved=300/300 med_abs_err=0.233 signflip=0.043 overshoot2x=0.140
+
+Per-row transfer records: receipts/arm2_v2_blk1.json, receipts/arm2_v2_emb.json
+(each row: home, dest, gain_dest, euclid achieved delta, geo achieved delta;
+target = −1.0 nat on margin = logit(top) − logit(alt)).
+
+Arm-1 in-session correlation probe (stdout verbatim, supplements results.json):
+
+blk1 n= 21
+  spearman eps* ~ hnorm: 0.408
+  spearman eps* ~ 1/gain: 0.699
+  hnorm range: 1.773 - 3.472
+  eps* range: 0.4852 - 587.501   <- S5+S2 wrong-sign wraparound outlier
+                                    (excl.: 0.4852 - 4.127, spread 8.5x)
+emb n= 20
+  spearman eps* ~ hnorm: 0.145
+  spearman eps* ~ 1/gain: 0.412
+  hnorm range: 0.447 - 0.582
+  eps* range: 0.1863 - 0.948
+
+Rig snapshot: poc_s2r4c4_holdout/20261120T203539415.
+Arm-1 full gauges: receipts/results.json (its transfer summary — 0.567/0.465
+nat median foreign-dose error, 4.3%/1.7% wrong-way — is the authoritative
+arm-1 foreign-transfer record; note its pair sampling draws both endpoints
+from the solvable pool, see README method note).

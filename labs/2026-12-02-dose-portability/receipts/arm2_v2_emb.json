@@ -1,0 +1,2102 @@
+[
+ {
+  "home": "S4+S3",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -1.167539,
+  "geo": -1.151535
+ },
+ {
+  "home": "H4+H2",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": null,
+  "geo": -0.9295
+ },
+ {
+  "home": "S4+S5",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": -0.137844,
+  "geo": -1.867718
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -1.097847,
+  "geo": -1.874893
+ },
+ {
+  "home": "S2+S5",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": null,
+  "geo": -0.776122
+ },
+ {
+  "home": "S5+S3",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.737466,
+  "geo": -0.620334
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.002298,
+  "geo": -1.867718
+ },
+ {
+  "home": "H4+H3",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -0.582667,
+  "geo": -0.776122
+ },
+ {
+  "home": "S3+S4",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -1.414706,
+  "geo": -0.922487
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -0.989109,
+  "geo": -1.241156
+ },
+ {
+  "home": "H3+H4",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -0.569482,
+  "geo": -0.776122
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.145196,
+  "geo": -0.9295
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.079627,
+  "geo": -1.867718
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -1.253866,
+  "geo": -1.276409
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": null,
+  "geo": -1.387618
+ },
+ {
+  "home": "H4+H3",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": 0.027207,
+  "geo": 0.807014
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -1.188533,
+  "geo": -2.187084
+ },
+ {
+  "home": "H4+H5",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -1.200418,
+  "geo": -0.922487
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -0.680022,
+  "geo": -3.663002
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.366873,
+  "geo": -0.9295
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -1.865135,
+  "geo": -1.044446
+ },
+ {
+  "home": "S5+S4",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.907529,
+  "geo": -0.683
+ },
+ {
+  "home": "S5+S3",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.587091,
+  "geo": -1.066597
+ },
+ {
+  "home": "H4+H3",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -0.625424,
+  "geo": -1.241156
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": null,
+  "geo": -0.620334
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.600818,
+  "geo": -1.387618
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -1.447743,
+  "geo": -3.602328
+ },
+ {
+  "home": "H4+H2",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": null,
+  "geo": -0.776122
+ },
+ {
+  "home": "H2+H5",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -0.968977,
+  "geo": -1.276409
+ },
+ {
+  "home": "S2+S3",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.041838,
+  "geo": -1.867718
+ },
+ {
+  "home": "H3+H5",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.900252,
+  "geo": -0.9295
+ },
+ {
+  "home": "H2+H5",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.326659,
+  "geo": -1.066597
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": null,
+  "geo": -2.187084
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -1.612644,
+  "geo": -2.187084
+ },
+ {
+  "home": "S3+S4",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.014673,
+  "geo": -0.896337
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -2.762551,
+  "geo": -3.663002
+ },
+ {
+  "home": "S3+S4",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.419357,
+  "geo": -0.83236
+ },
+ {
+  "home": "H3+H4",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": 0.029058,
+  "geo": 0.807014
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -1.281757,
+  "geo": -0.922487
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -1.97132,
+  "geo": -3.663002
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.773463,
+  "geo": -1.066597
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -0.10326,
+  "geo": 0.807014
+ },
+ {
+  "home": "H2+H5",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -0.756174,
+  "geo": -1.241156
+ },
+ {
+  "home": "S2+S4",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.076202,
+  "geo": -1.867718
+ },
+ {
+  "home": "S4+S5",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -4.02479,
+  "geo": -1.241156
+ },
+ {
+  "home": "H4+H3",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -0.504454,
+  "geo": -3.663002
+ },
+ {
+  "home": "S2+S3",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.333111,
+  "geo": -0.9295
+ },
+ {
+  "home": "S3+S4",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -0.803127,
+  "geo": -0.776122
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -0.672087,
+  "geo": -3.602328
+ },
+ {
+  "home": "H5+H3",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -4.333722,
+  "geo": -3.602328
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": null,
+  "geo": -0.83236
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -1.835346,
+  "geo": -1.151535
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -0.964327,
+  "geo": -3.663002
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": null,
+  "geo": -0.893927
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -1.2735,
+  "geo": 0.807014
+ },
+ {
+  "home": "H3+H5",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -2.993225,
+  "geo": -2.187084
+ },
+ {
+  "home": "H3+H5",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.793412,
+  "geo": -1.386265
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.644524,
+  "geo": -0.896337
+ },
+ {
+  "home": "H2+H5",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -0.835824,
+  "geo": -0.896337
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -0.465891,
+  "geo": -3.602328
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": null,
+  "geo": -0.620334
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.369756,
+  "geo": -0.83236
+ },
+ {
+  "home": "H3+H2",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.683505,
+  "geo": -0.620334
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.563625,
+  "geo": -1.386265
+ },
+ {
+  "home": "H4+H2",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": null,
+  "geo": -0.922487
+ },
+ {
+  "home": "H2+H5",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -0.771253,
+  "geo": -1.104593
+ },
+ {
+  "home": "S2+S5",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": null,
+  "geo": -1.109726
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.38072,
+  "geo": -1.157712
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -2.27201,
+  "geo": -1.151535
+ },
+ {
+  "home": "H2+H4",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": null,
+  "geo": -3.663002
+ },
+ {
+  "home": "S2+S3",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.202979,
+  "geo": -0.896337
+ },
+ {
+  "home": "S3+S5",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -1.165334,
+  "geo": -0.9295
+ },
+ {
+  "home": "H4+H3",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.133957,
+  "geo": -1.874893
+ },
+ {
+  "home": "S3+S4",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.591892,
+  "geo": -0.620334
+ },
+ {
+  "home": "H4+H2",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": null,
+  "geo": -3.602328
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.028569,
+  "geo": -1.867718
+ },
+ {
+  "home": "S2+S3",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.398871,
+  "geo": -0.83236
+ },
+ {
+  "home": "H4+H5",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -0.816859,
+  "geo": -0.893927
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.517597,
+  "geo": -0.683
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.444141,
+  "geo": -1.386265
+ },
+ {
+  "home": "S2+S5",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": null,
+  "geo": -0.620334
+ },
+ {
+  "home": "H5+H3",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": -0.135823,
+  "geo": -0.83236
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -1.419476,
+  "geo": -1.104593
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -1.66062,
+  "geo": -1.104593
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -0.632565,
+  "geo": -3.602328
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -1.049299,
+  "geo": -1.241156
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -0.994047,
+  "geo": -1.104593
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": null,
+  "geo": -0.922487
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -1.037125,
+  "geo": -1.104593
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": null,
+  "geo": -1.151535
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": null,
+  "geo": -0.893927
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.788106,
+  "geo": -0.896337
+ },
+ {
+  "home": "S5+S4",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -2.66856,
+  "geo": -1.044446
+ },
+ {
+  "home": "S4+S3",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -0.078911,
+  "geo": 0.807014
+ },
+ {
+  "home": "S2+S3",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.391236,
+  "geo": -1.109726
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -1.320055,
+  "geo": -1.276409
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.869063,
+  "geo": -1.157712
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -1.004735,
+  "geo": -0.620334
+ },
+ {
+  "home": "S2+S3",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.842363,
+  "geo": -1.157712
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.870878,
+  "geo": -0.620334
+ },
+ {
+  "home": "H4+H2",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": null,
+  "geo": -0.620334
+ },
+ {
+  "home": "S5+S2",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": null,
+  "geo": -1.386265
+ },
+ {
+  "home": "S4+S5",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -4.61551,
+  "geo": -3.602328
+ },
+ {
+  "home": "H5+H2",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -1.733364,
+  "geo": -0.893927
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": null,
+  "geo": -0.9295
+ },
+ {
+  "home": "S4+S3",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -1.47415,
+  "geo": -1.044446
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.273394,
+  "geo": -1.874893
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.325833,
+  "geo": -1.386265
+ },
+ {
+  "home": "S5+S4",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -1.122411,
+  "geo": 0.807014
+ },
+ {
+  "home": "S5+S2",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": null,
+  "geo": -1.151535
+ },
+ {
+  "home": "H2+H4",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": null,
+  "geo": -3.602328
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -1.223072,
+  "geo": 0.807014
+ },
+ {
+  "home": "H5+H2",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -3.96275,
+  "geo": -2.187084
+ },
+ {
+  "home": "S2+S4",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -0.869216,
+  "geo": -1.104593
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -2.543534,
+  "geo": -1.044446
+ },
+ {
+  "home": "S4+S2",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.25834,
+  "geo": -1.874893
+ },
+ {
+  "home": "H4+H2",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": null,
+  "geo": -1.386265
+ },
+ {
+  "home": "S2+S5",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": null,
+  "geo": -0.896337
+ },
+ {
+  "home": "S4+S3",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.589358,
+  "geo": -0.620334
+ },
+ {
+  "home": "H4+H3",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.232223,
+  "geo": -1.109726
+ },
+ {
+  "home": "S3+S4",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.407782,
+  "geo": -1.066597
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -0.022989,
+  "geo": 0.807014
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -0.963163,
+  "geo": -0.893927
+ },
+ {
+  "home": "H4+H3",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.394763,
+  "geo": -1.157712
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.082787,
+  "geo": -1.867718
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.473468,
+  "geo": -1.386265
+ },
+ {
+  "home": "H3+H2",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.444154,
+  "geo": -1.874893
+ },
+ {
+  "home": "H3+H2",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.41222,
+  "geo": -1.109726
+ },
+ {
+  "home": "H3+H5",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -3.513121,
+  "geo": -1.151535
+ },
+ {
+  "home": "H3+H4",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -0.709389,
+  "geo": -0.896337
+ },
+ {
+  "home": "S5+S3",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -1.09308,
+  "geo": -0.776122
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.339209,
+  "geo": -1.109726
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -1.072078,
+  "geo": -2.187084
+ },
+ {
+  "home": "H3+H4",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.272577,
+  "geo": -1.066597
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": null,
+  "geo": -3.602328
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.587145,
+  "geo": -0.620334
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -2.093527,
+  "geo": -0.922487
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -1.462173,
+  "geo": -1.044446
+ },
+ {
+  "home": "S5+S3",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.398964,
+  "geo": -0.896337
+ },
+ {
+  "home": "H4+H3",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.374472,
+  "geo": -0.683
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -1.753226,
+  "geo": -3.663002
+ },
+ {
+  "home": "H5+H2",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.55048,
+  "geo": -1.109726
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": null,
+  "geo": -0.896337
+ },
+ {
+  "home": "H2+H5",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.27009,
+  "geo": -1.109726
+ },
+ {
+  "home": "H2+H4",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": null,
+  "geo": -1.867718
+ },
+ {
+  "home": "H4+H5",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -0.680378,
+  "geo": -0.776122
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.63397,
+  "geo": -0.683
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.656218,
+  "geo": -0.683
+ },
+ {
+  "home": "S2+S3",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.385285,
+  "geo": -1.874893
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -1.447761,
+  "geo": -0.776122
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": null,
+  "geo": -1.276409
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -1.102213,
+  "geo": -1.276409
+ },
+ {
+  "home": "H5+H3",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -3.088992,
+  "geo": -1.104593
+ },
+ {
+  "home": "S4+S5",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": -0.177193,
+  "geo": -0.83236
+ },
+ {
+  "home": "S5+S3",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.584561,
+  "geo": -1.387618
+ },
+ {
+  "home": "S4+S2",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -1.410028,
+  "geo": -0.922487
+ },
+ {
+  "home": "S4+S2",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.011054,
+  "geo": -0.896337
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -2.280718,
+  "geo": -1.276409
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -1.39565,
+  "geo": -0.922487
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -0.984491,
+  "geo": -1.104593
+ },
+ {
+  "home": "S5+S3",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -1.886019,
+  "geo": -1.276409
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -1.64916,
+  "geo": -1.276409
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -1.057221,
+  "geo": -3.663002
+ },
+ {
+  "home": "H3+H5",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -4.942897,
+  "geo": -3.663002
+ },
+ {
+  "home": "H2+H5",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.036471,
+  "geo": -0.9295
+ },
+ {
+  "home": "H4+H2",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": null,
+  "geo": -1.104593
+ },
+ {
+  "home": "H3+H5",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -1.136207,
+  "geo": -1.157712
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": null,
+  "geo": -1.044446
+ },
+ {
+  "home": "S2+S4",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.262669,
+  "geo": -1.386265
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -0.791918,
+  "geo": -0.776122
+ },
+ {
+  "home": "S5+S4",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.520484,
+  "geo": -1.109726
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.979451,
+  "geo": -0.620334
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.595244,
+  "geo": -1.387618
+ },
+ {
+  "home": "S3+S5",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": -0.223881,
+  "geo": -0.83236
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -1.096344,
+  "geo": -3.602328
+ },
+ {
+  "home": "S5+S4",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -5.438677,
+  "geo": -3.663002
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -0.877097,
+  "geo": -0.893927
+ },
+ {
+  "home": "S4+S2",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -1.006711,
+  "geo": -1.241156
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.552198,
+  "geo": -1.109726
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.506708,
+  "geo": -1.157712
+ },
+ {
+  "home": "H4+H5",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -0.854372,
+  "geo": -0.896337
+ },
+ {
+  "home": "H5+H2",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.859908,
+  "geo": -0.896337
+ },
+ {
+  "home": "S5+S4",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -2.233305,
+  "geo": -1.276409
+ },
+ {
+  "home": "S3+S5",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -5.858869,
+  "geo": -3.663002
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -1.185713,
+  "geo": -0.893927
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.509739,
+  "geo": -1.066597
+ },
+ {
+  "home": "S2+S3",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": -1.643123,
+  "geo": -0.922487
+ },
+ {
+  "home": "S3+S4",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -1.005087,
+  "geo": -1.104593
+ },
+ {
+  "home": "S2+S4",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -0.544271,
+  "geo": -2.187084
+ },
+ {
+  "home": "S3+S5",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -4.513703,
+  "geo": -1.151535
+ },
+ {
+  "home": "H4+H2",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": null,
+  "geo": -1.151535
+ },
+ {
+  "home": "H5+H2",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -1.521324,
+  "geo": -0.776122
+ },
+ {
+  "home": "H5+H2",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -5.849622,
+  "geo": -3.663002
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -1.312784,
+  "geo": -1.044446
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.82445,
+  "geo": -0.896337
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -0.345006,
+  "geo": -3.602328
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -2.895483,
+  "geo": -1.044446
+ },
+ {
+  "home": "H2+H4",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": null,
+  "geo": -1.386265
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.418249,
+  "geo": -1.066597
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.543043,
+  "geo": -1.109726
+ },
+ {
+  "home": "H3+H2",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.542718,
+  "geo": -1.387618
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -0.332199,
+  "geo": 0.807014
+ },
+ {
+  "home": "S2+S5",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": null,
+  "geo": -1.276409
+ },
+ {
+  "home": "H5+H2",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -4.824131,
+  "geo": -3.602328
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -0.980682,
+  "geo": -3.663002
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.297348,
+  "geo": -1.109726
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.176295,
+  "geo": -1.386265
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.68423,
+  "geo": -1.157712
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -0.701578,
+  "geo": -1.151535
+ },
+ {
+  "home": "H4+H2",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": null,
+  "geo": -3.663002
+ },
+ {
+  "home": "S4+S2",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -0.658385,
+  "geo": -1.157712
+ },
+ {
+  "home": "S5+S2",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": null,
+  "geo": -2.187084
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": null,
+  "geo": -0.776122
+ },
+ {
+  "home": "S2+S3",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -1.158236,
+  "geo": -0.893927
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.068361,
+  "geo": -1.867718
+ },
+ {
+  "home": "H4+H2",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": null,
+  "geo": -1.044446
+ },
+ {
+  "home": "H2+H5",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -0.468141,
+  "geo": -2.187084
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": null,
+  "geo": -1.276409
+ },
+ {
+  "home": "S2+S3",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -0.289981,
+  "geo": 0.807014
+ },
+ {
+  "home": "S2+S3",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -1.620049,
+  "geo": -1.151535
+ },
+ {
+  "home": "S4+S2",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -0.974182,
+  "geo": -0.893927
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.388456,
+  "geo": -0.83236
+ },
+ {
+  "home": "H5+H3",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": -0.123936,
+  "geo": -1.867718
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -1.343287,
+  "geo": -1.104593
+ },
+ {
+  "home": "H5+H2",
+  "dest": "H4+H5",
+  "gain_dest": -3.4221,
+  "euclid": -2.322109,
+  "geo": -1.276409
+ },
+ {
+  "home": "S5+S2",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": null,
+  "geo": -1.157712
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -1.044698,
+  "geo": -1.874893
+ },
+ {
+  "home": "S3+S4",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.30539,
+  "geo": -1.387618
+ },
+ {
+  "home": "S4+S2",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.31169,
+  "geo": -1.386265
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.399982,
+  "geo": -1.109726
+ },
+ {
+  "home": "H5+H2",
+  "dest": "S4+S2",
+  "gain_dest": -3.113358,
+  "euclid": -3.477464,
+  "geo": -1.104593
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -1.529755,
+  "geo": -0.776122
+ },
+ {
+  "home": "H4+H3",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.27979,
+  "geo": -1.066597
+ },
+ {
+  "home": "S4+S2",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -0.990968,
+  "geo": -3.663002
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -1.427485,
+  "geo": -1.241156
+ },
+ {
+  "home": "S4+S2",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.419073,
+  "geo": -0.83236
+ },
+ {
+  "home": "H5+H4",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": -0.073855,
+  "geo": 0.807014
+ },
+ {
+  "home": "S4+S3",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.255964,
+  "geo": -1.874893
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -0.606174,
+  "geo": -1.241156
+ },
+ {
+  "home": "H5+H2",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -1.087843,
+  "geo": -1.874893
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.139811,
+  "geo": -0.9295
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.957879,
+  "geo": -0.620334
+ },
+ {
+  "home": "H3+H4",
+  "dest": "S3+S4",
+  "gain_dest": -1.826445,
+  "euclid": -0.484434,
+  "geo": -3.663002
+ },
+ {
+  "home": "S4+S3",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.418713,
+  "geo": -0.83236
+ },
+ {
+  "home": "S3+S5",
+  "dest": "S5+S3",
+  "gain_dest": -1.364174,
+  "euclid": -1.192897,
+  "geo": -1.157712
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": null,
+  "geo": -1.386265
+ },
+ {
+  "home": "S5+S4",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -3.456681,
+  "geo": -1.241156
+ },
+ {
+  "home": "S3+S4",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -0.642559,
+  "geo": -3.602328
+ },
+ {
+  "home": "S3+S4",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.521658,
+  "geo": -0.683
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.293031,
+  "geo": -0.83236
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.617098,
+  "geo": -1.387618
+ },
+ {
+  "home": "H4+H5",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.181634,
+  "geo": -1.874893
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.037179,
+  "geo": -0.896337
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.233109,
+  "geo": -0.896337
+ },
+ {
+  "home": "S2+S5",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": null,
+  "geo": -1.241156
+ },
+ {
+  "home": "H4+H3",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": -0.357905,
+  "geo": -3.602328
+ },
+ {
+  "home": "H2+H4",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": null,
+  "geo": -1.151535
+ },
+ {
+  "home": "S5+S2",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": null,
+  "geo": -1.066597
+ },
+ {
+  "home": "S3+S5",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": -0.154291,
+  "geo": -1.867718
+ },
+ {
+  "home": "H3+H2",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.4174,
+  "geo": -0.9295
+ },
+ {
+  "home": "H4+H5",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.276553,
+  "geo": -1.109726
+ },
+ {
+  "home": "S2+S3",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.61856,
+  "geo": -0.683
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": null,
+  "geo": 0.807014
+ },
+ {
+  "home": "S5+S2",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": null,
+  "geo": -1.241156
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -0.305812,
+  "geo": -1.386265
+ },
+ {
+  "home": "H2+H4",
+  "dest": "H3+H4",
+  "gain_dest": -5.898719,
+  "euclid": null,
+  "geo": -0.922487
+ },
+ {
+  "home": "S2+S4",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -0.914182,
+  "geo": -0.896337
+ },
+ {
+  "home": "S4+S2",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -0.660105,
+  "geo": -2.187084
+ },
+ {
+  "home": "S5+S3",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": -0.569372,
+  "geo": -0.9295
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -1.228145,
+  "geo": -1.151535
+ },
+ {
+  "home": "H5+H3",
+  "dest": "S2+S3",
+  "gain_dest": -1.795897,
+  "euclid": -3.770435,
+  "geo": -2.187084
+ },
+ {
+  "home": "H4+H3",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -0.689383,
+  "geo": -0.893927
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -0.903718,
+  "geo": -1.151535
+ },
+ {
+  "home": "H4+H5",
+  "dest": "S4+S3",
+  "gain_dest": -2.876757,
+  "euclid": -0.780118,
+  "geo": -1.241156
+ },
+ {
+  "home": "S3+S4",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.067555,
+  "geo": -1.867718
+ },
+ {
+  "home": "S4+S2",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.299946,
+  "geo": -1.387618
+ },
+ {
+  "home": "S2+S4",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": -0.469779,
+  "geo": -0.683
+ },
+ {
+  "home": "S3+S5",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.807325,
+  "geo": -1.066597
+ },
+ {
+  "home": "S3+S2",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -1.704544,
+  "geo": -1.151535
+ },
+ {
+  "home": "S5+S2",
+  "dest": "S3+S2",
+  "gain_dest": -1.348094,
+  "euclid": null,
+  "geo": -3.602328
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -1.304092,
+  "geo": -0.776122
+ },
+ {
+  "home": "H2+H3",
+  "dest": "S2+S5",
+  "gain_dest": 0.987338,
+  "euclid": 0.065122,
+  "geo": -1.867718
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H2+H4",
+  "gain_dest": 1.22638,
+  "euclid": 0.503267,
+  "geo": -1.109726
+ },
+ {
+  "home": "H4+H2",
+  "dest": "H3+H5",
+  "gain_dest": 0.296435,
+  "euclid": null,
+  "geo": 0.807014
+ },
+ {
+  "home": "S5+S4",
+  "dest": "H5+H4",
+  "gain_dest": -4.028465,
+  "euclid": -1.720697,
+  "geo": -0.896337
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H3+H2",
+  "gain_dest": -3.582346,
+  "euclid": -1.485073,
+  "geo": -0.776122
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S5+S2",
+  "gain_dest": 2.104473,
+  "euclid": 0.418068,
+  "geo": -0.83236
+ },
+ {
+  "home": "H5+H3",
+  "dest": "H2+H3",
+  "gain_dest": -3.833882,
+  "euclid": -1.672808,
+  "geo": -0.893927
+ },
+ {
+  "home": "S4+S3",
+  "dest": "H2+H5",
+  "gain_dest": -3.147845,
+  "euclid": -1.293507,
+  "geo": -1.387618
+ },
+ {
+  "home": "S4+S5",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -4.377726,
+  "geo": -1.151535
+ },
+ {
+  "home": "H2+H4",
+  "dest": "S3+S5",
+  "gain_dest": -2.283398,
+  "euclid": null,
+  "geo": -0.683
+ },
+ {
+  "home": "H5+H2",
+  "dest": "S4+S5",
+  "gain_dest": -0.609301,
+  "euclid": -1.040363,
+  "geo": -1.386265
+ },
+ {
+  "home": "S2+S5",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": null,
+  "geo": -1.874893
+ },
+ {
+  "home": "H5+H2",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -4.490405,
+  "geo": -1.151535
+ },
+ {
+  "home": "S4+S5",
+  "dest": "H4+H2",
+  "gain_dest": 1.546083,
+  "euclid": 0.7893,
+  "geo": -1.066597
+ },
+ {
+  "home": "S3+S2",
+  "dest": "H5+H2",
+  "gain_dest": -3.035244,
+  "euclid": -0.666374,
+  "geo": -0.620334
+ },
+ {
+  "home": "H5+H4",
+  "dest": "S2+S4",
+  "gain_dest": -3.488626,
+  "euclid": -1.154294,
+  "geo": -1.151535
+ },
+ {
+  "home": "H4+H3",
+  "dest": "S5+S4",
+  "gain_dest": 0.862044,
+  "euclid": 0.006621,
+  "geo": -0.9295
+ },
+ {
+  "home": "H3+H5",
+  "dest": "H5+H3",
+  "gain_dest": -0.374593,
+  "euclid": -0.823348,
+  "geo": -1.874893
+ },
+ {
+  "home": "H2+H3",
+  "dest": "H4+H3",
+  "gain_dest": -4.992921,
+  "euclid": -1.527337,
+  "geo": -1.044446
+ }
+]
