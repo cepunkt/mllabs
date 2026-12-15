@@ -1,0 +1,1187 @@
+{
+  "experiment": "foundation/01_color_nat_sizing",
+  "device": "cuda",
+  "seeds": {
+    "model_seed": 42,
+    "dataset_seed": 1042,
+    "stream_seed": 2042
+  },
+  "protocol": {
+    "n_hues": 12,
+    "n_shades": 3,
+    "v_nom": 36,
+    "seq_len": 6,
+    "widths": [
+      4,
+      8,
+      12,
+      20,
+      32
+    ],
+    "n_layers": 2,
+    "n_heads": 2,
+    "steps": 2000,
+    "batch_size": 64,
+    "lr": 0.004,
+    "n_train": 12000,
+    "n_eval_disjoint": 800
+  },
+  "modes": {
+    "A": {
+      "title": "Mode A: Markov-1 Local Step (allow_repeat=True)",
+      "prediction": {
+        "v_nom": 36,
+        "seq_len": 6,
+        "allow_repeat": true,
+        "h_rule_by_pos": [
+          3.5835,
+          1.9309,
+          1.978,
+          1.9645,
+          1.9667,
+          1.969
+        ],
+        "h_rule_mean": 2.2321,
+        "hard_elim_coarse_mean": 1.1552,
+        "hard_elim_fine_mean": 0.1962,
+        "distinct_cones_by_pos": [
+          1,
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "total_distinct_cones": 181,
+        "d_min_hyperplane": 8,
+        "d_nozzle_predicted": 8,
+        "rec_d": 8
+      },
+      "runs": [
+        {
+          "d_model": 4,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 612,
+          "steps": 2000,
+          "elapsed_seconds": 8.46,
+          "s_fed_total_nats": 1952401.1,
+          "step0_anchor": {
+            "f_0": 3.5829,
+            "ell_0": 3.5856,
+            "g_0": -0.0027
+          },
+          "metrics": {
+            "freedom_F": 2.512,
+            "surprise_ell": 2.4836,
+            "gap_g": 0.0284,
+            "s2_logit_var": 13.0173,
+            "h_rule": 2.2309,
+            "elim_nom": 1.0715,
+            "elim_live_mean": -0.2812,
+            "elim_live_by_pos": [
+              0.0979,
+              -0.3948,
+              -0.342,
+              -0.3481,
+              -0.3582,
+              -0.3417
+            ],
+            "invalid_mass_mean": 0.1418,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.189,
+              0.163,
+              0.1644,
+              0.17,
+              0.1643
+            ],
+            "coarse_invalid_mass_mean": 0.0537,
+            "wall_leak": 0.1622,
+            "surv_tilt": 0.0842,
+            "d_eff_hidden": 3.533,
+            "un_fenced_slack": 0.467,
+            "d_eff_unembed": 2.86,
+            "pre_ln_f_l2_by_pos": [
+              0.952,
+              0.59,
+              0.588,
+              0.593,
+              0.589,
+              0.587
+            ],
+            "rollout_fine_legal": 0.4075,
+            "rollout_coarse_hue_legal": 0.72,
+            "rollout_fine_only_shed": 0.3125,
+            "rollout_off_hue": 0.28,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                10,
+                11
+              ],
+              [
+                4,
+                4,
+                3,
+                3,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                1,
+                34,
+                1,
+                33
+              ],
+              [
+                0,
+                34,
+                1,
+                1,
+                2,
+                5
+              ],
+              [
+                27,
+                28,
+                34,
+                30,
+                27,
+                27
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                24,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 8,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 1736,
+          "steps": 2000,
+          "elapsed_seconds": 8.49,
+          "s_fed_total_nats": 1783406.3,
+          "step0_anchor": {
+            "f_0": 3.5814,
+            "ell_0": 3.5831,
+            "g_0": -0.0017
+          },
+          "metrics": {
+            "freedom_F": 2.291,
+            "surprise_ell": 2.2484,
+            "gap_g": 0.0427,
+            "s2_logit_var": 16.5962,
+            "h_rule": 2.2309,
+            "elim_nom": 1.2925,
+            "elim_live_mean": -0.0602,
+            "elim_live_by_pos": [
+              0.0045,
+              -0.0783,
+              -0.0712,
+              -0.0714,
+              -0.0728,
+              -0.0718
+            ],
+            "invalid_mass_mean": 0.0119,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0152,
+              0.0138,
+              0.0139,
+              0.0142,
+              0.014
+            ],
+            "coarse_invalid_mass_mean": 0.008,
+            "wall_leak": 0.012,
+            "surv_tilt": 0.0042,
+            "d_eff_hidden": 6.868,
+            "un_fenced_slack": 1.132,
+            "d_eff_unembed": 6.329,
+            "pre_ln_f_l2_by_pos": [
+              1.563,
+              0.749,
+              0.763,
+              0.759,
+              0.764,
+              0.761
+            ],
+            "rollout_fine_legal": 0.94,
+            "rollout_coarse_hue_legal": 0.96,
+            "rollout_fine_only_shed": 0.02,
+            "rollout_off_hue": 0.04,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                10,
+                7
+              ],
+              [
+                4,
+                8,
+                10,
+                7,
+                6,
+                6
+              ],
+              [
+                2,
+                2,
+                1,
+                34,
+                1,
+                3
+              ],
+              [
+                0,
+                34,
+                1,
+                1,
+                2,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                22,
+                21
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                24,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 12,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 3372,
+          "steps": 2000,
+          "elapsed_seconds": 8.57,
+          "s_fed_total_nats": 1767524.3,
+          "step0_anchor": {
+            "f_0": 3.5802,
+            "ell_0": 3.5909,
+            "g_0": -0.0107
+          },
+          "metrics": {
+            "freedom_F": 2.273,
+            "surprise_ell": 2.2443,
+            "gap_g": 0.0286,
+            "s2_logit_var": 12.477,
+            "h_rule": 2.2309,
+            "elim_nom": 1.3106,
+            "elim_live_mean": -0.0421,
+            "elim_live_by_pos": [
+              0.0046,
+              -0.055,
+              -0.0502,
+              -0.0505,
+              -0.0512,
+              -0.0502
+            ],
+            "invalid_mass_mean": 0.0076,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0096,
+              0.0089,
+              0.009,
+              0.0091,
+              0.0089
+            ],
+            "coarse_invalid_mass_mean": 0.0053,
+            "wall_leak": 0.0076,
+            "surv_tilt": 0.0046,
+            "d_eff_hidden": 9.353,
+            "un_fenced_slack": 2.647,
+            "d_eff_unembed": 9.23,
+            "pre_ln_f_l2_by_pos": [
+              2.265,
+              0.973,
+              0.982,
+              0.976,
+              0.98,
+              0.981
+            ],
+            "rollout_fine_legal": 0.9525,
+            "rollout_coarse_hue_legal": 0.97,
+            "rollout_fine_only_shed": 0.0175,
+            "rollout_off_hue": 0.03,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                10,
+                11
+              ],
+              [
+                4,
+                8,
+                10,
+                7,
+                6,
+                6
+              ],
+              [
+                2,
+                2,
+                1,
+                34,
+                1,
+                3
+              ],
+              [
+                0,
+                34,
+                1,
+                1,
+                2,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                22,
+                21
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                24,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 20,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 8180,
+          "steps": 2000,
+          "elapsed_seconds": 8.42,
+          "s_fed_total_nats": 1762099.4,
+          "step0_anchor": {
+            "f_0": 3.5775,
+            "ell_0": 3.5903,
+            "g_0": -0.0128
+          },
+          "metrics": {
+            "freedom_F": 2.2691,
+            "surprise_ell": 2.2452,
+            "gap_g": 0.0239,
+            "s2_logit_var": 13.1227,
+            "h_rule": 2.2309,
+            "elim_nom": 1.3144,
+            "elim_live_mean": -0.0382,
+            "elim_live_by_pos": [
+              0.0048,
+              -0.0505,
+              -0.0463,
+              -0.0462,
+              -0.0461,
+              -0.0451
+            ],
+            "invalid_mass_mean": 0.0071,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.009,
+              0.0083,
+              0.0084,
+              0.0086,
+              0.0084
+            ],
+            "coarse_invalid_mass_mean": 0.0051,
+            "wall_leak": 0.0072,
+            "surv_tilt": 0.0058,
+            "d_eff_hidden": 11.372,
+            "un_fenced_slack": 8.628,
+            "d_eff_unembed": 13.147,
+            "pre_ln_f_l2_by_pos": [
+              5.443,
+              1.912,
+              1.951,
+              1.938,
+              1.954,
+              1.962
+            ],
+            "rollout_fine_legal": 0.9525,
+            "rollout_coarse_hue_legal": 0.9675,
+            "rollout_fine_only_shed": 0.015,
+            "rollout_off_hue": 0.0325,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                10,
+                11
+              ],
+              [
+                4,
+                4,
+                3,
+                7,
+                6,
+                6
+              ],
+              [
+                2,
+                2,
+                1,
+                34,
+                1,
+                3
+              ],
+              [
+                0,
+                34,
+                1,
+                1,
+                2,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                22,
+                21
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                24,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 32,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 19232,
+          "steps": 2000,
+          "elapsed_seconds": 8.37,
+          "s_fed_total_nats": 1752615.0,
+          "step0_anchor": {
+            "f_0": 3.5771,
+            "ell_0": 3.5831,
+            "g_0": -0.006
+          },
+          "metrics": {
+            "freedom_F": 2.2615,
+            "surprise_ell": 2.2452,
+            "gap_g": 0.0163,
+            "s2_logit_var": 12.2934,
+            "h_rule": 2.2309,
+            "elim_nom": 1.322,
+            "elim_live_mean": -0.0306,
+            "elim_live_by_pos": [
+              0.0042,
+              -0.0412,
+              -0.0369,
+              -0.0374,
+              -0.037,
+              -0.0354
+            ],
+            "invalid_mass_mean": 0.0059,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0075,
+              0.0068,
+              0.007,
+              0.0071,
+              0.007
+            ],
+            "coarse_invalid_mass_mean": 0.0042,
+            "wall_leak": 0.0059,
+            "surv_tilt": 0.0073,
+            "d_eff_hidden": 11.892,
+            "un_fenced_slack": 20.108,
+            "d_eff_unembed": 15.278,
+            "pre_ln_f_l2_by_pos": [
+              13.905,
+              7.21,
+              7.359,
+              7.344,
+              7.325,
+              7.381
+            ],
+            "rollout_fine_legal": 0.965,
+            "rollout_coarse_hue_legal": 0.9775,
+            "rollout_fine_only_shed": 0.0125,
+            "rollout_off_hue": 0.0225,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                10,
+                11
+              ],
+              [
+                4,
+                4,
+                3,
+                7,
+                6,
+                6
+              ],
+              [
+                2,
+                2,
+                1,
+                34,
+                1,
+                3
+              ],
+              [
+                0,
+                34,
+                1,
+                1,
+                2,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                22,
+                21
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                24,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        }
+      ]
+    },
+    "B": {
+      "title": "Mode B: Full-Lag Non-Replacement (allow_repeat=False)",
+      "prediction": {
+        "v_nom": 36,
+        "seq_len": 6,
+        "allow_repeat": false,
+        "h_rule_by_pos": [
+          3.5835,
+          1.7686,
+          1.6537,
+          1.5316,
+          1.4482,
+          1.3841
+        ],
+        "h_rule_mean": 1.895,
+        "hard_elim_coarse_mean": 1.1552,
+        "hard_elim_fine_mean": 0.5333,
+        "distinct_cones_by_pos": [
+          1,
+          36,
+          216,
+          474,
+          732,
+          840
+        ],
+        "total_distinct_cones": 2299,
+        "d_min_hyperplane": 12,
+        "d_nozzle_predicted": 16,
+        "rec_d": 20
+      },
+      "runs": [
+        {
+          "d_model": 4,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 612,
+          "steps": 2000,
+          "elapsed_seconds": 8.33,
+          "s_fed_total_nats": 1941434.7,
+          "step0_anchor": {
+            "f_0": 3.5829,
+            "ell_0": 3.586,
+            "g_0": -0.0031
+          },
+          "metrics": {
+            "freedom_F": 2.5088,
+            "surprise_ell": 2.4411,
+            "gap_g": 0.0676,
+            "s2_logit_var": 14.8181,
+            "h_rule": 1.906,
+            "elim_nom": 1.0747,
+            "elim_live_mean": -0.6028,
+            "elim_live_by_pos": [
+              0.1193,
+              -0.5758,
+              -0.6738,
+              -0.766,
+              -0.8302,
+              -0.8902
+            ],
+            "invalid_mass_mean": 0.3415,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.3307,
+              0.3793,
+              0.4176,
+              0.4503,
+              0.471
+            ],
+            "coarse_invalid_mass_mean": 0.0523,
+            "wall_leak": 0.4635,
+            "surv_tilt": 0.0877,
+            "d_eff_hidden": 3.493,
+            "un_fenced_slack": 0.507,
+            "d_eff_unembed": 2.86,
+            "pre_ln_f_l2_by_pos": [
+              0.848,
+              0.572,
+              0.557,
+              0.559,
+              0.557,
+              0.56
+            ],
+            "rollout_fine_legal": 0.0775,
+            "rollout_coarse_hue_legal": 0.715,
+            "rollout_fine_only_shed": 0.6375,
+            "rollout_off_hue": 0.285,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                3,
+                1
+              ],
+              [
+                4,
+                8,
+                9,
+                15,
+                16,
+                12
+              ],
+              [
+                26,
+                28,
+                31,
+                34,
+                1,
+                3
+              ],
+              [
+                0,
+                34,
+                1,
+                4,
+                8,
+                10
+              ],
+              [
+                3,
+                2,
+                34,
+                30,
+                29,
+                29
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                29,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 8,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 1736,
+          "steps": 2000,
+          "elapsed_seconds": 8.2,
+          "s_fed_total_nats": 1694684.4,
+          "step0_anchor": {
+            "f_0": 3.5814,
+            "ell_0": 3.5845,
+            "g_0": -0.0031
+          },
+          "metrics": {
+            "freedom_F": 2.1912,
+            "surprise_ell": 2.1182,
+            "gap_g": 0.073,
+            "s2_logit_var": 18.9262,
+            "h_rule": 1.906,
+            "elim_nom": 1.3923,
+            "elim_live_mean": -0.2852,
+            "elim_live_by_pos": [
+              0.0619,
+              -0.1788,
+              -0.3009,
+              -0.3718,
+              -0.4341,
+              -0.4878
+            ],
+            "invalid_mass_mean": 0.1344,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0582,
+              0.1377,
+              0.1735,
+              0.2074,
+              0.2295
+            ],
+            "coarse_invalid_mass_mean": 0.0177,
+            "wall_leak": 0.1534,
+            "surv_tilt": 0.0601,
+            "d_eff_hidden": 6.384,
+            "un_fenced_slack": 1.616,
+            "d_eff_unembed": 6.567,
+            "pre_ln_f_l2_by_pos": [
+              1.773,
+              0.787,
+              0.758,
+              0.745,
+              0.746,
+              0.74
+            ],
+            "rollout_fine_legal": 0.4125,
+            "rollout_coarse_hue_legal": 0.9,
+            "rollout_fine_only_shed": 0.4875,
+            "rollout_off_hue": 0.1,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                11,
+                8,
+                10,
+                7
+              ],
+              [
+                4,
+                8,
+                10,
+                15,
+                16,
+                12
+              ],
+              [
+                26,
+                28,
+                27,
+                24,
+                22,
+                22
+              ],
+              [
+                0,
+                34,
+                1,
+                4,
+                8,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                21,
+                22,
+                21
+              ],
+              [
+                25,
+                24,
+                22,
+                24,
+                28,
+                25
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 12,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 3372,
+          "steps": 2000,
+          "elapsed_seconds": 8.21,
+          "s_fed_total_nats": 1608713.1,
+          "step0_anchor": {
+            "f_0": 3.5802,
+            "ell_0": 3.5909,
+            "g_0": -0.0107
+          },
+          "metrics": {
+            "freedom_F": 2.0506,
+            "surprise_ell": 2.012,
+            "gap_g": 0.0386,
+            "s2_logit_var": 14.766,
+            "h_rule": 1.906,
+            "elim_nom": 1.5329,
+            "elim_live_mean": -0.1446,
+            "elim_live_by_pos": [
+              0.0024,
+              -0.0743,
+              -0.1295,
+              -0.1789,
+              -0.2285,
+              -0.2591
+            ],
+            "invalid_mass_mean": 0.0574,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0164,
+              0.0488,
+              0.072,
+              0.0955,
+              0.1116
+            ],
+            "coarse_invalid_mass_mean": 0.008,
+            "wall_leak": 0.0615,
+            "surv_tilt": 0.0409,
+            "d_eff_hidden": 9.568,
+            "un_fenced_slack": 2.432,
+            "d_eff_unembed": 9.739,
+            "pre_ln_f_l2_by_pos": [
+              2.744,
+              1.008,
+              0.968,
+              0.94,
+              0.934,
+              0.927
+            ],
+            "rollout_fine_legal": 0.685,
+            "rollout_coarse_hue_legal": 0.9475,
+            "rollout_fine_only_shed": 0.2625,
+            "rollout_off_hue": 0.0525,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                10,
+                8,
+                5,
+                7
+              ],
+              [
+                4,
+                8,
+                10,
+                7,
+                11,
+                13
+              ],
+              [
+                2,
+                10,
+                11,
+                14,
+                17,
+                19
+              ],
+              [
+                0,
+                34,
+                1,
+                4,
+                8,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                26,
+                29
+              ],
+              [
+                25,
+                24,
+                22,
+                20,
+                16,
+                12
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 20,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 8180,
+          "steps": 2000,
+          "elapsed_seconds": 8.37,
+          "s_fed_total_nats": 1572013.8,
+          "step0_anchor": {
+            "f_0": 3.5775,
+            "ell_0": 3.5914,
+            "g_0": -0.0139
+          },
+          "metrics": {
+            "freedom_F": 2.0017,
+            "surprise_ell": 1.9764,
+            "gap_g": 0.0253,
+            "s2_logit_var": 12.6559,
+            "h_rule": 1.906,
+            "elim_nom": 1.5818,
+            "elim_live_mean": -0.0957,
+            "elim_live_by_pos": [
+              0.0025,
+              -0.0537,
+              -0.0843,
+              -0.1153,
+              -0.1498,
+              -0.1736
+            ],
+            "invalid_mass_mean": 0.0309,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0112,
+              0.0247,
+              0.0365,
+              0.0511,
+              0.0618
+            ],
+            "coarse_invalid_mass_mean": 0.0068,
+            "wall_leak": 0.0321,
+            "surv_tilt": 0.0311,
+            "d_eff_hidden": 13.778,
+            "un_fenced_slack": 6.222,
+            "d_eff_unembed": 15.459,
+            "pre_ln_f_l2_by_pos": [
+              4.914,
+              1.607,
+              1.556,
+              1.528,
+              1.51,
+              1.5
+            ],
+            "rollout_fine_legal": 0.84,
+            "rollout_coarse_hue_legal": 0.9475,
+            "rollout_fine_only_shed": 0.1075,
+            "rollout_off_hue": 0.0525,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                10,
+                8,
+                5,
+                7
+              ],
+              [
+                4,
+                8,
+                10,
+                15,
+                16,
+                12
+              ],
+              [
+                2,
+                1,
+                4,
+                6,
+                10,
+                14
+              ],
+              [
+                0,
+                34,
+                1,
+                4,
+                8,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                19,
+                18
+              ],
+              [
+                25,
+                24,
+                22,
+                20,
+                16,
+                12
+              ]
+            ],
+            "self_test_passed": true
+          }
+        },
+        {
+          "d_model": 32,
+          "n_layers": 2,
+          "n_heads": 2,
+          "n_params": 19232,
+          "steps": 2000,
+          "elapsed_seconds": 8.19,
+          "s_fed_total_nats": 1550308.7,
+          "step0_anchor": {
+            "f_0": 3.5771,
+            "ell_0": 3.5844,
+            "g_0": -0.0073
+          },
+          "metrics": {
+            "freedom_F": 1.9798,
+            "surprise_ell": 1.9665,
+            "gap_g": 0.0132,
+            "s2_logit_var": 12.0137,
+            "h_rule": 1.906,
+            "elim_nom": 1.6038,
+            "elim_live_mean": -0.0738,
+            "elim_live_by_pos": [
+              0.0023,
+              -0.0313,
+              -0.0749,
+              -0.0967,
+              -0.1169,
+              -0.1252
+            ],
+            "invalid_mass_mean": 0.0246,
+            "invalid_mass_by_pos": [
+              0.0,
+              0.0067,
+              0.0232,
+              0.0324,
+              0.0411,
+              0.0444
+            ],
+            "coarse_invalid_mass_mean": 0.0047,
+            "wall_leak": 0.0254,
+            "surv_tilt": 0.0288,
+            "d_eff_hidden": 17.764,
+            "un_fenced_slack": 14.236,
+            "d_eff_unembed": 19.742,
+            "pre_ln_f_l2_by_pos": [
+              7.22,
+              4.393,
+              4.265,
+              4.231,
+              4.183,
+              4.137
+            ],
+            "rollout_fine_legal": 0.87,
+            "rollout_coarse_hue_legal": 0.9625,
+            "rollout_fine_only_shed": 0.0925,
+            "rollout_off_hue": 0.0375,
+            "sample_rollouts": [
+              [
+                11,
+                14,
+                10,
+                8,
+                5,
+                7
+              ],
+              [
+                4,
+                8,
+                10,
+                7,
+                6,
+                10
+              ],
+              [
+                2,
+                1,
+                4,
+                6,
+                10,
+                14
+              ],
+              [
+                0,
+                34,
+                1,
+                4,
+                8,
+                5
+              ],
+              [
+                27,
+                28,
+                24,
+                22,
+                19,
+                21
+              ],
+              [
+                25,
+                24,
+                22,
+                20,
+                16,
+                12
+              ]
+            ],
+            "self_test_passed": true
+          }
+        }
+      ]
+    }
+  }
+}

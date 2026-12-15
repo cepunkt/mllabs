@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mllabs"
+version = "0.1.0"
+description = "Public bench experiments and visual tutorials on autoregressive mechanism (CC0-1.0)."
+readme = "README.md"
+license = {text = "CC0-1.0"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Andreas Cerny"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "pyyaml>=6.0",
+  "torch>=2.1",
+  "matplotlib>=3.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP", "C901", "PLR0912", "PLR0915", "SIM", "ARG"]
+ignore = ["E501"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.per-file-ignores]
+"experiments/**/*.py" = ["E402"]
+
+[tool.importlinter]
+root_package = "mllabs"
+
+[[tool.importlinter.contracts]]
+name = "Bottom contracts and pure simplex math import nothing above"
+type = "forbidden"
+source_modules = [
+  "mllabs.contracts",
+  "mllabs.ledger.simplex",
+  "mllabs.ledger.geometry",
+]
+forbidden_modules = [
+  "mllabs.config",
+  "mllabs.rigs",
+  "mllabs.models",
+  "mllabs.ledger.closed_rule",
+  "mllabs.viz",
+]
+
+[[tool.importlinter.contracts]]
+name = "Ledger and viz primitives never depend on concrete rigs or neural models"
+type = "forbidden"
+source_modules = [
+  "mllabs.ledger",
+  "mllabs.viz",
+]
+forbidden_modules = [
+  "mllabs.rigs",
+  "mllabs.models",
+  "mllabs.config",
+]

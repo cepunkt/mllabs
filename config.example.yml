@@ -1,0 +1,15 @@
+# Global environment configuration for `mllabs`.
+# Copy to `config.yml` (git-ignored) to customize device or move scratch/run outputs outside the repo.
+
+# Compute device selector: "auto" | "gpu" | "cuda" | "cuda:0" | "cpu"
+device: "auto"
+
+# Scratch cache directory for generated cohorts (.npy) and model checkpoints (.pt)
+# Relative paths resolve against the repository root.
+data_dir: "./data"
+
+# Where experiment run outputs (JSON summaries & rendered plots) are written:
+#   "experiment" -> writes directly into each experiment's local `receipts/` folder (default)
+#   "/path/..."  -> writes scratch runs to `<output_dir>/<track>/<experiment>/`
+#                   (pass `--publish-receipts` to `run.py` when updating committed `receipts/`)
+output_dir: "experiment"

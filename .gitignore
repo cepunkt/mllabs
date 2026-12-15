@@ -1,0 +1,26 @@
+# Local workstation global config override
+config.yml
+
+# Local experiment datasets, checkpoints, and raster images (use deterministic .svg for committed figures)
+data/
+*.pt
+*.ckpt
+*.png
+
+# Virtual environments
+.venv/
+venv/
+
+# Python build & bytecode caches
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS & editor scratch
+.DS_Store
+*~
+*.swp
