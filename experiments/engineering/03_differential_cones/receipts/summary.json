@@ -1,0 +1,69 @@
+{
+  "experiment": "engineering/03_differential_cones",
+  "device": "cuda",
+  "parameter_counts": {
+    "plant_d32_L4": 35296,
+    "cone_d6_L2": 966,
+    "cone_tok_b_d6_L2": 810
+  },
+  "all_invariant_checks_passed": true,
+  "cohorts": {
+    "common": {
+      "plant_exact_match": 1.0,
+      "plant_nll": 0.0012,
+      "parallel_d6_nll": 0.3614,
+      "series_d6_nll": 6.5786,
+      "parallel_minus_series": -6.2172,
+      "canary_delta_plant_minus_cone": -0.3602
+    },
+    "rare": {
+      "plant_exact_match": 1.0,
+      "plant_nll": 0.0122,
+      "parallel_d6_nll": 7.214,
+      "series_d6_nll": 7.1621,
+      "parallel_minus_series": 0.0519,
+      "canary_delta_plant_minus_cone": -7.2018
+    },
+    "singleton": {
+      "plant_exact_match": 1.0,
+      "plant_nll": 0.0366,
+      "parallel_d6_nll": 12.5541,
+      "series_d6_nll": 7.0544,
+      "parallel_minus_series": 5.4996,
+      "canary_delta_plant_minus_cone": -12.5174
+    },
+    "unseen": {
+      "plant_exact_match": 0.625,
+      "plant_nll": 0.2598,
+      "parallel_d6_nll": 19.6242,
+      "series_d6_nll": 3.0013,
+      "parallel_minus_series": 16.6229,
+      "canary_delta_plant_minus_cone": -19.3644
+    }
+  },
+  "low_pass_60pct_noise_filter": {
+    "common_noisy60_nll": 5.1249,
+    "rare_noisy60_nll": 6.2177,
+    "singleton_noisy60_nll": 6.4816,
+    "unseen_noisy60_nll": 6.6701,
+    "auroc_noisy60_cone_unseen_vs_common": 0.9337
+  },
+  "bridge_b_cross_tokenizer": {
+    "tok_a_nll_common": 0.3614,
+    "tok_a_nll_rare": 7.214,
+    "tok_a_nll_unseen_bluff": 19.6242,
+    "tok_b_span_nll_common": 2.6251,
+    "tok_b_span_nll_rare": 8.1843,
+    "tok_b_span_nll_unseen_bluff": 12.1584,
+    "cross_tokenizer_span_pearson_r": 0.8115,
+    "tok_b_auroc_unseen_vs_common": 0.9771
+  },
+  "triage_and_auroc": {
+    "black_box_auroc_parallel_minus_series_unseen_vs_common": 0.9916,
+    "black_box_auroc_parallel_minus_series_unseen_vs_common_and_rare": 0.9636,
+    "common_pass_rate": 0.8958,
+    "rare_cone_only_pass_rate": 0.1,
+    "rare_rescued_or_pass_rate": 0.65,
+    "unseen_false_pass_rate": 0.0729
+  }
+}
