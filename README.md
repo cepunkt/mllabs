@@ -1,5 +1,5 @@
-# mllabs — Public Bench Experiments on Autoregressive Mechanism
-> Companion to [`mlpoking`](https://github.com/cepunkt/mlpoking): where the mechanism prose gets receipts.
+# mllabs — Public Bench Experiments & Visual Tutorials on Autoregressive Mechanism
+> Companion to [`mlpoking`](https://github.com/cepunkt/mlpoking): runnable toy rigs, exact `nat` gauges, and visual receipts.
 >
 > Established: 2026-12-02 · Status: active · License: CC0-1.0
 
@@ -7,48 +7,43 @@
 
 ## What This Repo Is
 
-Deterministic bench experiments probing how statistical sequence machines
-actually behave, published with **pre-registered predictions and committed
-receipts**. Each lab folder is a self-contained record: question, predictions,
-method, results, and verdict — readable standalone, no context required.
-
-The epistemic order is enforced by structure:
+Small, deterministic bench experiments demonstrating how statistical sequence machines actually carve exclusion walls in **nats**, size internal subspaces, and fail under structural bottlenecks—runnable locally in a couple of minutes on consumer hardware.
 
 ```text
 Mechanism  >  Observation  >  Prediction  >  Speculation
 ```
 
-Predictions are committed **before** their receipts. The git history is the
-notary: anyone can verify with `git log` that the predictions section of a lab
-README predates the run outputs it is judged against. Retro-fitting is left to
-the rest of the field.
-
 ## Layout
 
 ```text
-labs/
-└── YYYY-MM-DD-<slug>/       # one folder = one experiment = the whole story
-    ├── README.md            # question, pre-registered predictions, kill conditions,
-    │                        #   method, receipts summary, report, caveats
-    ├── code/                # the rig and gauges, as close to as-run as possible
-    └── receipts/            # committed run outputs: JSON, seeds, config hashes
+config.example.yml         # global device & output_dir template (copy to git-ignored config.yml)
+reference/                 # binding 0-based conventions, 3 geometry floors, symbols, equations, glossary
+src/mllabs/                # compact shared bench kit: config loader, rigs, TinyCausalTransformer, nat ledger, viz
+experiments/
+  foundation/              # numbered tutorial track on internal carving, nat sizing, and exclusion dynamics
+    01_color_nat_sizing/   # README report + runnable run.py + committed JSON & plain-text SVG receipts
+labs/                      # standalone field pokes & pre-registered challenge receipts
+data/                      # default git-ignored local cache (overridable in config.yml)
 ```
 
-Rules of the house:
+## Quickstart
 
-1. **Predictions above receipts.** The README's pre-registered section lands
-   first; every prediction names its own kill condition.
-2. **Wrong counts as data.** A falsified prediction stays in the README,
-   marked as inverted. Unfavorable results are content, not shame.
-3. **Receipts are committed, not promised.** Seeds, config snapshots, and
-   outputs ship as-is. Bench-grade code is labeled bench-grade; no
-   regeneration theater.
-4. **Public mechanisms only.** Experiments reference the published baseline
-   (`mlpoking`); private bench hypotheses stay out.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e .
+
+# Optional: customize device ("auto" | "gpu" | "cpu") or external scratch/output paths
+cp config.example.yml config.yml
+
+python3 experiments/foundation/01_color_nat_sizing/run.py --mode both
+```
+
+---
 
 ## Reference Shelf
 
-Shared mathematical spaces, symbols, and gauge definitions across all bench folders:
+Shared mathematical spaces, `0`-based indexing conventions, symbols, and gauge equations across all experiments:
 
 - **[`reference/conventions.md`](reference/conventions.md)** — Binding bench accounting and indexing rules: `nats` throughout, `|V_nom|` includes specials, `0`-based token positions (`t = 0` is always the first token regardless of `<BOS>`/`<EOS>`), explicit coverage regimes, and prompt-root split deduplication.
 - **[`reference/geometry-levels.md`](reference/geometry-levels.md)** — The three mathematical floors (Intrinsic Simplex `nats`, Non-Linear Folding & Tangent Lenses, Euclidean Observer Shadows) and which floor each experimental gauge actually reads.
@@ -56,7 +51,20 @@ Shared mathematical spaces, symbols, and gauge definitions across all bench fold
 - **[`reference/equations.md`](reference/equations.md)** — Exact implemented identities: closed-rule `D_KL = Wall_Leak + Surv_Tilt`, open-alphabet `(F, ℓ, g)` + 3-invariant self-test, first-order Kirchhoff branch shares, Two-Wing norm-topology envelope, and `Bridge A` / `Bridge B` cone differentials.
 - **[`reference/glossary.md`](reference/glossary.md)** — Operational bench glossary (Shannon vs. Boltzmann families, variance regimes, Parallel vs. Series reference cones, Two-Wing envelope) and the five bench reading rules.
 
-## The Labs
+---
+
+## Tutorial Experiments (`experiments/`)
+
+### Foundation (`experiments/foundation/`)
+
+| Experiment | Question | Key Receipt |
+|------------|----------|-------------|
+| **[`01_color_nat_sizing`](experiments/foundation/01_color_nat_sizing/)** | Can required width `d`, active rank `d_eff` saturation, and two-stage failure shedding be predicted from a color rule's `nat` / cone structure *before Step 1*? | Pre-flight predicts `rec_d = 8` (Markov-1) vs. `20` (no-repeat); at `d = 8`, Mode A hits `94.0%` legal while Mode B holds `90.0%` coarse hue and sheds `48.8%` on repeats (`10/10` 3-invariant checks pass). |
+| **[`02_init_closure_and_elimination`](experiments/foundation/02_init_closure_and_elimination/)** | Is the function space complete at `Step 0`, and does sequential training acquire patterns or raise exclusion walls (`Σ ∂ℓ/∂z_v = 0`)? | Spiky init (`F_0 = 0.11 nats`) re-widens **upward** (`+2.64 nats` to `2.75`) as wrong spikes are priced out before converging with flat init onto `1.99 nats`; readout time-lapse shows coarse walls rising before fine repeat trenches while `7` legal survivors settle flat (`22/22` 3-invariant checks pass). |
+
+---
+
+## Field Pokes & Pre-Registered Challenges (`labs/`)
 
 | Lab | Date | Question | Verdict |
 |-----|------|----------|---------|
