@@ -1,0 +1,139 @@
+{
+  "experiment": "engineering/04_zero_vocab_triangulation",
+  "device": "cuda",
+  "all_invariant_checks_passed": true,
+  "in_domain_a_tokens_0_23": {
+    "watchers": {
+      "lexical_bi_full": {
+        "auroc_overall": 0.8995,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 0.5982,
+        "mean_p_by_regime": {
+          "clean": 0.383,
+          "valid_bridge": 0.0003,
+          "local_bluff": 0.9996,
+          "global_drift": 0.4723
+        }
+      },
+      "0vocab_causal": {
+        "auroc_overall": 0.8624,
+        "auroc_bluff_vs_valid_bridge": 0.4498,
+        "auroc_global_drift_vs_clean": 1.0,
+        "mean_p_by_regime": {
+          "clean": 0.0006,
+          "valid_bridge": 0.4459,
+          "local_bluff": 0.423,
+          "global_drift": 0.9999
+        }
+      },
+      "0vocab_short_w1": {
+        "auroc_overall": 0.8802,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 0.5208,
+        "mean_p_by_regime": {
+          "clean": 0.4602,
+          "valid_bridge": 0.0016,
+          "local_bluff": 0.9986,
+          "global_drift": 0.4758
+        }
+      },
+      "0vocab_med_w5": {
+        "auroc_overall": 0.8671,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 0.4686,
+        "mean_p_by_regime": {
+          "clean": 0.5467,
+          "valid_bridge": 0.0007,
+          "local_bluff": 0.9998,
+          "global_drift": 0.53
+        }
+      },
+      "0vocab_full_w16": {
+        "auroc_overall": 1.0,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 1.0,
+        "mean_p_by_regime": {
+          "clean": 0.0,
+          "valid_bridge": 0.0,
+          "local_bluff": 1.0,
+          "global_drift": 1.0
+        }
+      }
+    },
+    "triangulation_differentials": {
+      "short_minus_med_on_valid_bridge": 0.0008,
+      "short_minus_med_on_local_bluff": -0.0012,
+      "full_minus_med_on_global_drift": 0.47,
+      "full_minus_med_on_local_bluff": 0.0001,
+      "auroc_drift_vs_bluff_via_full_minus_med": 1.0,
+      "auroc_bridge_vs_clean_via_short_minus_med": 0.6714
+    }
+  },
+  "zero_shot_domain_b_tokens_24_47": {
+    "watchers": {
+      "lexical_bi_full": {
+        "auroc_overall": 0.5163,
+        "auroc_bluff_vs_valid_bridge": 0.5338,
+        "auroc_global_drift_vs_clean": 0.4869,
+        "mean_p_by_regime": {
+          "clean": 0.2022,
+          "valid_bridge": 0.3269,
+          "local_bluff": 0.2759,
+          "global_drift": 0.2232
+        }
+      },
+      "0vocab_causal": {
+        "auroc_overall": 0.8807,
+        "auroc_bluff_vs_valid_bridge": 0.5229,
+        "auroc_global_drift_vs_clean": 1.0,
+        "mean_p_by_regime": {
+          "clean": 0.001,
+          "valid_bridge": 0.5182,
+          "local_bluff": 0.5294,
+          "global_drift": 0.9999
+        }
+      },
+      "0vocab_short_w1": {
+        "auroc_overall": 0.7516,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 0.4889,
+        "mean_p_by_regime": {
+          "clean": 0.4538,
+          "valid_bridge": 0.0016,
+          "local_bluff": 0.5174,
+          "global_drift": 0.4411
+        }
+      },
+      "0vocab_med_w5": {
+        "auroc_overall": 0.8873,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 0.5493,
+        "mean_p_by_regime": {
+          "clean": 0.542,
+          "valid_bridge": 0.0008,
+          "local_bluff": 0.9989,
+          "global_drift": 0.5734
+        }
+      },
+      "0vocab_full_w16": {
+        "auroc_overall": 1.0,
+        "auroc_bluff_vs_valid_bridge": 1.0,
+        "auroc_global_drift_vs_clean": 1.0,
+        "mean_p_by_regime": {
+          "clean": 0.0,
+          "valid_bridge": 0.0001,
+          "local_bluff": 0.996,
+          "global_drift": 1.0
+        }
+      }
+    },
+    "triangulation_differentials": {
+      "short_minus_med_on_valid_bridge": 0.0008,
+      "short_minus_med_on_local_bluff": -0.4815,
+      "full_minus_med_on_global_drift": 0.4266,
+      "full_minus_med_on_local_bluff": -0.0029,
+      "auroc_drift_vs_bluff_via_full_minus_med": 1.0,
+      "auroc_bridge_vs_clean_via_short_minus_med": 0.6428
+    }
+  }
+}
