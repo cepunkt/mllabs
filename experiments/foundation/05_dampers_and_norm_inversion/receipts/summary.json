@@ -1,0 +1,258 @@
+{
+  "experiment": "foundation/05_dampers_and_norm_inversion",
+  "device": "cuda",
+  "pre_norm": {
+    "norm_mode": "pre",
+    "freedom_F": 2.091,
+    "surprise_ell": 2.0686,
+    "h_rule_all": 2.0072,
+    "fog_h_rule": 3.4995,
+    "grounded_invalid_mass": 0.0348,
+    "self_test_passed": true,
+    "trajectories": {
+      "norm_t0_by_layer": [
+        0.6008,
+        9.1628,
+        10.306,
+        11.1696,
+        11.8141
+      ],
+      "norm_fog_by_layer": [
+        0.5491,
+        7.9762,
+        9.1296,
+        10.0093,
+        10.6512
+      ],
+      "norm_grounded_by_layer": [
+        0.8353,
+        3.1232,
+        3.129,
+        3.0817,
+        3.0042
+      ],
+      "cos_dh_h_fog": [
+        0.7531,
+        0.8619,
+        0.8062,
+        0.8294
+      ],
+      "cos_dh_h_grounded": [
+        0.6966,
+        -0.044,
+        -0.1818,
+        -0.2219
+      ],
+      "lens_kl_fog": [
+        1.1137,
+        0.0128,
+        0.0125,
+        0.0044
+      ],
+      "lens_kl_grounded": [
+        0.6028,
+        0.0508,
+        0.0864,
+        0.0573
+      ]
+    },
+    "clamping": {
+      "ranked_damper_dims": [
+        15,
+        16,
+        11,
+        1,
+        12
+      ],
+      "sweep": [
+        {
+          "clamped_k": 0,
+          "clamped_dims": [],
+          "fog_freedom_F": 3.5529,
+          "fog_phantom_elim_live": -0.0534,
+          "fog_sideways_argmax_flip": 0.0,
+          "grounded_collateral_argmax_flip": 0.0,
+          "grounded_invalid_mass": 0.0348
+        },
+        {
+          "clamped_k": 1,
+          "clamped_dims": [
+            15
+          ],
+          "fog_freedom_F": 2.8198,
+          "fog_phantom_elim_live": 0.6797,
+          "fog_sideways_argmax_flip": 0.9496,
+          "grounded_collateral_argmax_flip": 0.2819,
+          "grounded_invalid_mass": 0.0362
+        },
+        {
+          "clamped_k": 2,
+          "clamped_dims": [
+            15,
+            16
+          ],
+          "fog_freedom_F": 2.6371,
+          "fog_phantom_elim_live": 0.8624,
+          "fog_sideways_argmax_flip": 0.9806,
+          "grounded_collateral_argmax_flip": 0.3536,
+          "grounded_invalid_mass": 0.0384
+        },
+        {
+          "clamped_k": 3,
+          "clamped_dims": [
+            15,
+            16,
+            11
+          ],
+          "fog_freedom_F": 2.3293,
+          "fog_phantom_elim_live": 1.1702,
+          "fog_sideways_argmax_flip": 0.9767,
+          "grounded_collateral_argmax_flip": 0.4866,
+          "grounded_invalid_mass": 0.0422
+        },
+        {
+          "clamped_k": 5,
+          "clamped_dims": [
+            15,
+            16,
+            11,
+            1,
+            12
+          ],
+          "fog_freedom_F": 1.706,
+          "fog_phantom_elim_live": 1.7935,
+          "fog_sideways_argmax_flip": 1.0,
+          "grounded_collateral_argmax_flip": 0.6235,
+          "grounded_invalid_mass": 0.0513
+        }
+      ]
+    }
+  },
+  "post_norm": {
+    "norm_mode": "post",
+    "freedom_F": 2.072,
+    "surprise_ell": 2.0539,
+    "h_rule_all": 2.0072,
+    "fog_h_rule": 3.4995,
+    "grounded_invalid_mass": 0.0257,
+    "self_test_passed": true,
+    "trajectories": {
+      "norm_t0_by_layer": [
+        0.375,
+        4.3954,
+        4.4381,
+        4.4288,
+        5.217
+      ],
+      "norm_fog_by_layer": [
+        0.4083,
+        4.4235,
+        4.4256,
+        4.428,
+        5.0425
+      ],
+      "norm_grounded_by_layer": [
+        0.6348,
+        4.4478,
+        4.4609,
+        4.4577,
+        4.2805
+      ],
+      "cos_dh_h_fog": [
+        0.9778,
+        -0.1367,
+        -0.0781,
+        0.5319
+      ],
+      "cos_dh_h_grounded": [
+        0.9836,
+        -0.094,
+        -0.1175,
+        -0.3127
+      ],
+      "lens_kl_fog": [
+        0.0472,
+        0.1153,
+        0.0606,
+        0.0754
+      ],
+      "lens_kl_grounded": [
+        0.0343,
+        0.0797,
+        0.0752,
+        0.0586
+      ]
+    },
+    "clamping": {
+      "ranked_damper_dims": [
+        5,
+        0,
+        8,
+        6,
+        10
+      ],
+      "sweep": [
+        {
+          "clamped_k": 0,
+          "clamped_dims": [],
+          "fog_freedom_F": 3.5432,
+          "fog_phantom_elim_live": -0.0437,
+          "fog_sideways_argmax_flip": 0.0,
+          "grounded_collateral_argmax_flip": 0.0,
+          "grounded_invalid_mass": 0.0257
+        },
+        {
+          "clamped_k": 1,
+          "clamped_dims": [
+            5
+          ],
+          "fog_freedom_F": 2.585,
+          "fog_phantom_elim_live": 0.9145,
+          "fog_sideways_argmax_flip": 0.845,
+          "grounded_collateral_argmax_flip": 0.229,
+          "grounded_invalid_mass": 0.0266
+        },
+        {
+          "clamped_k": 2,
+          "clamped_dims": [
+            5,
+            0
+          ],
+          "fog_freedom_F": 2.5757,
+          "fog_phantom_elim_live": 0.9238,
+          "fog_sideways_argmax_flip": 0.845,
+          "grounded_collateral_argmax_flip": 0.5591,
+          "grounded_invalid_mass": 0.0318
+        },
+        {
+          "clamped_k": 3,
+          "clamped_dims": [
+            5,
+            0,
+            8
+          ],
+          "fog_freedom_F": 2.3464,
+          "fog_phantom_elim_live": 1.1531,
+          "fog_sideways_argmax_flip": 0.8062,
+          "grounded_collateral_argmax_flip": 0.5767,
+          "grounded_invalid_mass": 0.0355
+        },
+        {
+          "clamped_k": 5,
+          "clamped_dims": [
+            5,
+            0,
+            8,
+            6,
+            10
+          ],
+          "fog_freedom_F": 2.403,
+          "fog_phantom_elim_live": 1.0965,
+          "fog_sideways_argmax_flip": 0.8101,
+          "grounded_collateral_argmax_flip": 0.697,
+          "grounded_invalid_mass": 0.061
+        }
+      ]
+    }
+  }
+}
