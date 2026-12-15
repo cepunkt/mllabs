@@ -21,7 +21,7 @@ reference/                 # binding 0-based conventions, 3 geometry floors, sym
 src/mllabs/                # compact shared bench kit: config loader, rigs, TinyCausalTransformer, nat ledger, viz
 experiments/
   foundation/              # numbered tutorial track on internal carving, nat sizing, and exclusion dynamics
-    01_color_nat_sizing/   # README report + runnable run.py + committed JSON & plain-text SVG receipts
+  engineering/             # numbered tutorial track on judge failure, trajectory telemetry, and low-pass cones
 labs/                      # standalone field pokes & pre-registered challenge receipts
 data/                      # default git-ignored local cache (overridable in config.yml)
 ```
@@ -64,6 +64,12 @@ Shared mathematical spaces, `0`-based indexing conventions, symbols, and gauge e
 | **[`03_deterministic_vs_random_init`](experiments/foundation/03_deterministic_vs_random_init/)** | Does neural carving require random "lottery ticket" initialization, or deterministic coordinate rank and cross-layer independence? | Monotonic 6-rung staircase (`zeros`/`ones` `IM = 0.71` → `ramp` `0.055` → `sin_wave` `0.031` → `0`-RNG `sin_global` **`0.024`, `86.7%` legal**), matching Gaussian `normal` (`0.028`) with zero RNG anywhere (`36/36` 3-invariant checks pass). |
 | **[`04_stream_order_and_repricing`](experiments/foundation/04_stream_order_and_repricing/)** | Does sequential training erase prior capabilities ("catastrophic forgetting"), and how does narrow post-training (`V_narrow ⊂ V_live`) carve `H → 0` chutes? | `A → B ≠ B → A` (`99.6%` Cool vs. `100%` Warm); `A`'s walls survive `B`'s `94.5%` global toll hijack at `Δθ = 0` (`54×` 20-step revival vs. cold init); narrow subset post-training spikes `Elim_live` (`-0.11 → +1.10 nats`) and locks `98.8%` of rollouts into single-shade chutes while `d_eff` stays intact (`12.62 → 12.22`, `15/15` 3-invariant checks pass). |
 | **[`05_dampers_and_norm_inversion`](experiments/foundation/05_dampers_and_norm_inversion/)** | Are high-magnitude residual units on ungrounded inputs "hallucination circuits," and do Euclidean trajectory signs hold across `Pre-Norm` vs. `Post-Norm`? | Interior Regime-B fog slots inflate `Pre-Norm` `‖h_4‖_2` `3.55×` (`10.65` vs. `3.00`) as `O(1/‖x‖_2)` dampers; clamping just `1` top unit flips `95.0%` of fog argmaxes sideways, manufactures `+0.68 nats` of fake overconfidence (`+1.79` at `k=5`), and flips `28.2%` of grounded outputs; `Post-Norm` inverts hop `cos(Δh_l, h_{l-1})` (`+0.86 → -0.14`) while Floor-1 `nats` stay invariant (`2/2` 3-invariant checks pass). |
+
+### Engineering (`experiments/engineering/`)
+
+| Experiment | Question | Key Receipt |
+|------------|----------|-------------|
+| **[`01_blind_judge_inversion`](experiments/engineering/01_blind_judge_inversion/)** | Why do large general-purpose LLM judges grade specialist models upside-down (`r < 0`), and how small can jurisdiction-gated low-pass cones go? | A `19,232`-param `d = 32` judge (`A + B`, missing `C`) inverts at **`r = -0.9917`**, grading the sharpest `C` model worst (`D_KL = 9.83`) and crowning `0%`-valid bluffers (`4.34`); `1/4` (`d = 8`, `1,736` params) and `1/8` (`d = 4`, **`612` params — `31.4×` smaller**) cones flag unmounted `C` out-of-jurisdiction (`+10 nats`) and rank all `7/7` candidates in exact true-error order via one-sided `S_out` (`r = +0.9993` and `+0.9899`, `7/7` 3-invariant checks pass). |
 
 ---
 
