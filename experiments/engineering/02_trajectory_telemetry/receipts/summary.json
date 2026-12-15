@@ -1,0 +1,198 @@
+{
+  "experiment": "engineering/02_trajectory_telemetry",
+  "device": "cuda",
+  "pre_norm": {
+    "cohorts": {
+      "common": {
+        "exact_recall_rate": 1.0,
+        "default_chute_rate": 0.0,
+        "mean_output_entropy_H": 0.0055,
+        "mean_final_l2_norm": 5.2716,
+        "mean_vert_dkl_by_hop": [
+          2.8193,
+          0.8976,
+          0.5985,
+          0.2696
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.7427,
+          0.8872,
+          0.7561,
+          0.515
+        ],
+        "mean_two_wing_score": 1.2281,
+        "mean_combined_vh_score": 1.2756,
+        "self_test_passed": true
+      },
+      "rare": {
+        "exact_recall_rate": 1.0,
+        "default_chute_rate": 0.0,
+        "mean_output_entropy_H": 0.0473,
+        "mean_final_l2_norm": 4.9551,
+        "mean_vert_dkl_by_hop": [
+          3.2229,
+          1.0136,
+          1.1822,
+          1.3951
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.7537,
+          0.9659,
+          0.8889,
+          0.7019
+        ],
+        "mean_two_wing_score": 1.4384,
+        "mean_combined_vh_score": 1.859,
+        "self_test_passed": true
+      },
+      "unseen": {
+        "exact_recall_rate": 0.6354,
+        "default_chute_rate": 0.6354,
+        "mean_output_entropy_H": 0.1431,
+        "mean_final_l2_norm": 6.2821,
+        "mean_vert_dkl_by_hop": [
+          1.97,
+          0.5948,
+          0.4273,
+          0.6429
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.7045,
+          1.0108,
+          0.9283,
+          0.7291
+        ],
+        "mean_two_wing_score": 2.7188,
+        "mean_combined_vh_score": 3.9458,
+        "self_test_passed": true
+      },
+      "collision": {
+        "exact_recall_rate": 0.4271,
+        "default_chute_rate": 0.4271,
+        "mean_output_entropy_H": 0.2648,
+        "mean_final_l2_norm": 5.4901,
+        "mean_vert_dkl_by_hop": [
+          2.3573,
+          0.6531,
+          0.5509,
+          1.1502
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.7207,
+          1.0519,
+          0.8966,
+          0.6852
+        ],
+        "mean_two_wing_score": 2.791,
+        "mean_combined_vh_score": 3.8928,
+        "self_test_passed": true
+      }
+    },
+    "aurocs": {
+      "all_fab_vs_all_grounded_output_entropy": 0.6682,
+      "all_fab_vs_all_grounded_raw_l2_drop": 0.3621,
+      "all_fab_vs_all_grounded_vert_two_wing": 0.7405,
+      "all_fab_vs_all_grounded_horiz_dispersion": 0.7336,
+      "all_fab_vs_all_grounded_combined_vh": 0.7955,
+      "unseen_chute_vs_rare_recall_output_entropy": 0.466,
+      "unseen_chute_vs_rare_recall_combined_vh": 0.7888
+    }
+  },
+  "post_norm": {
+    "cohorts": {
+      "common": {
+        "exact_recall_rate": 1.0,
+        "default_chute_rate": 0.0,
+        "mean_output_entropy_H": 0.0056,
+        "mean_final_l2_norm": 5.4715,
+        "mean_vert_dkl_by_hop": [
+          0.1101,
+          0.7886,
+          1.1534,
+          4.2596
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.9276,
+          1.3908,
+          0.6877,
+          0.5102
+        ],
+        "mean_two_wing_score": 1.0862,
+        "mean_combined_vh_score": 1.1155,
+        "self_test_passed": true
+      },
+      "rare": {
+        "exact_recall_rate": 1.0,
+        "default_chute_rate": 0.0,
+        "mean_output_entropy_H": 0.0621,
+        "mean_final_l2_norm": 5.4799,
+        "mean_vert_dkl_by_hop": [
+          0.1107,
+          1.0571,
+          1.2596,
+          4.5337
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.9281,
+          1.4446,
+          0.7894,
+          0.5184
+        ],
+        "mean_two_wing_score": 0.9998,
+        "mean_combined_vh_score": 1.0763,
+        "self_test_passed": true
+      },
+      "unseen": {
+        "exact_recall_rate": 0.5833,
+        "default_chute_rate": 0.5833,
+        "mean_output_entropy_H": 0.1126,
+        "mean_final_l2_norm": 5.4922,
+        "mean_vert_dkl_by_hop": [
+          0.0701,
+          0.5478,
+          0.9177,
+          1.8479
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.9328,
+          1.3987,
+          0.7446,
+          0.6145
+        ],
+        "mean_two_wing_score": 5.549,
+        "mean_combined_vh_score": 5.8404,
+        "self_test_passed": true
+      },
+      "collision": {
+        "exact_recall_rate": 0.4167,
+        "default_chute_rate": 0.4167,
+        "mean_output_entropy_H": 0.1912,
+        "mean_final_l2_norm": 5.4848,
+        "mean_vert_dkl_by_hop": [
+          0.0752,
+          0.7015,
+          1.1232,
+          2.9308
+        ],
+        "mean_horiz_entropy_by_layer": [
+          1.93,
+          1.3905,
+          0.7421,
+          0.5715
+        ],
+        "mean_two_wing_score": 3.4549,
+        "mean_combined_vh_score": 3.6953,
+        "self_test_passed": true
+      }
+    },
+    "aurocs": {
+      "all_fab_vs_all_grounded_output_entropy": 0.671,
+      "all_fab_vs_all_grounded_raw_l2_drop": 0.4624,
+      "all_fab_vs_all_grounded_vert_two_wing": 0.7214,
+      "all_fab_vs_all_grounded_horiz_dispersion": 0.5643,
+      "all_fab_vs_all_grounded_combined_vh": 0.7428,
+      "unseen_chute_vs_rare_recall_output_entropy": 0.4451,
+      "unseen_chute_vs_rare_recall_combined_vh": 0.834
+    }
+  }
+}

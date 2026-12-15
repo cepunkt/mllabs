@@ -70,6 +70,7 @@ Shared mathematical spaces, `0`-based indexing conventions, symbols, and gauge e
 | Experiment | Question | Key Receipt |
 |------------|----------|-------------|
 | **[`01_blind_judge_inversion`](experiments/engineering/01_blind_judge_inversion/)** | Why do large general-purpose LLM judges grade specialist models upside-down (`r < 0`), and how small can jurisdiction-gated low-pass cones go? | A `19,232`-param `d = 32` judge (`A + B`, missing `C`) inverts at **`r = -0.9917`**, grading the sharpest `C` model worst (`D_KL = 9.83`) and crowning `0%`-valid bluffers (`4.34`); `1/4` (`d = 8`, `1,736` params) and `1/8` (`d = 4`, **`612` params — `31.4×` smaller**) cones flag unmounted `C` out-of-jurisdiction (`+10 nats`) and rank all `7/7` candidates in exact true-error order via one-sided `S_out` (`r = +0.9993` and `+0.9899`, `7/7` 3-invariant checks pass). |
+| **[`02_trajectory_telemetry`](experiments/engineering/02_trajectory_telemetry/)** | Can a single white-box forward pass catch high-confidence default-chute fabrications where output entropy goes blind (`AUROC < 0.50`), across both `Pre-Norm` and `Post-Norm`? | On `FactRecallRig`, `H(P_L)` inverts below chance on `Unseen` chute bluffs vs. `k = 3` `Rare` recall (`0.466` `Pre-Norm` / `0.445` `Post-Norm`), while `0`-parameter vertical Two-Wing climb (`¬Coast ∧ ¬Panic`) + horizontal `1.0`-simplex dispersion lifts AUROC to **`0.789` / `0.834`** (`0.796` / `0.743` across all cohorts, `8/8` 3-invariant checks pass). |
 
 ---
 
