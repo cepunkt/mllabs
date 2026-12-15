@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CC0-1.0
-"""Compact, readable Causal Transformer (`RoPE` / `learned` / `none`, `Pre-Norm` / `Post-Norm`)."""
+"""Compact, readable Causal Transformer (`RoPE` / `learned` / `none`, `Pre-Norm` / `Post-Norm`, 6-rung init)."""
 from __future__ import annotations
 
 import math
@@ -7,6 +7,11 @@ from dataclasses import dataclass
 
 import torch
 from torch import nn
+
+_GOLDEN_RATIO: float = (1.0 + math.sqrt(5.0)) / 2.0
+VALID_INIT_MODES: frozenset[str] = frozenset(
+    {"normal", "zeros", "ones", "ramp", "sin_wave", "sin_global"}
+)
 
 
 @dataclass(frozen=True)
@@ -17,8 +22,9 @@ class TinyTransformerConfig:
     n_layers: int = 2
     n_heads: int = 2
     d_mlp: int | None = None
-    pe_scheme: str = "rope"   # "rope" | "learned" | "none"
-    norm_mode: str = "pre"    # "pre" | "post"
+    pe_scheme: str = "rope"     # "rope" | "learned" | "none"
+    norm_mode: str = "pre"      # "pre" | "post"
+    init_mode: str = "normal"   # "normal" | "zeros" | "ones" | "ramp" | "sin_wave" | "sin_global"
     rope_base: float = 10000.0
     init_std: float = 0.02
     unembed_init_std: float | None = None
@@ -104,6 +110,67 @@ class _CausalBlock(nn.Module):
         return x, weights
 
 
+def _reset_layernorms(model: nn.Module) -> set[int]:
+    ln_ids: set[int] = set()
+    for mod in model.modules():
+        if isinstance(mod, nn.LayerNorm):
+            nn.init.ones_(mod.weight)
+            nn.init.zeros_(mod.bias)
+            ln_ids.update((id(mod.weight), id(mod.bias)))
+    return ln_ids
+
+
+def _fill_deterministic_tensor(p: torch.Tensor, mode: str, sigma: float, offset: int) -> None:
+    n = p.numel()
+    if mode == "ramp":
+        if n == 1:
+            p.zero_()
+        else:
+            bound = math.sqrt(3.0) * sigma
+            p.view(-1).copy_(torch.linspace(-bound, bound, steps=n, dtype=p.dtype, device=p.device))
+        return
+    start = (offset + 1) if mode == "sin_global" else 1
+    k = torch.arange(start, start + n, dtype=torch.float64, device=p.device)
+    vals = math.sqrt(2.0) * sigma * torch.sin((k * k) * _GOLDEN_RATIO)
+    p.view(-1).copy_(vals.to(dtype=p.dtype))
+
+
+def _initialize_model_weights(model: TinyCausalTransformer, cfg: TinyTransformerConfig) -> None:
+    if cfg.init_mode not in VALID_INIT_MODES:
+        raise ValueError(f"Unsupported init_mode '{cfg.init_mode}'; expected one of {sorted(VALID_INIT_MODES)}")
+    ln_ids = _reset_layernorms(model)
+    u_std = cfg.unembed_init_std if cfg.unembed_init_std is not None else cfg.init_std
+
+    if cfg.init_mode == "normal":
+        for p in model.parameters():
+            if id(p) not in ln_ids and p.dim() > 1:
+                nn.init.normal_(p, std=cfg.init_std)
+        nn.init.normal_(model.unembed.weight, std=u_std)
+        nn.init.normal_(model.anchor, std=cfg.init_std)
+        return
+
+    if cfg.init_mode in ("zeros", "ones"):
+        val = 0.0 if cfg.init_mode == "zeros" else 1.0
+        for p in model.parameters():
+            if id(p) not in ln_ids:
+                nn.init.constant_(p, val)
+        return
+
+    bias_sigmas = {
+        id(mod.bias): (1.0 / math.sqrt(mod.in_features)) / math.sqrt(3.0)
+        for mod in model.modules()
+        if isinstance(mod, nn.Linear) and mod.bias is not None
+    }
+    offset = 0
+    with torch.no_grad():
+        for p in model.parameters():
+            if id(p) in ln_ids:
+                continue
+            sigma = u_std if id(p) == id(model.unembed.weight) else bias_sigmas.get(id(p), cfg.init_std)
+            _fill_deterministic_tensor(p, cfg.init_mode, sigma, offset)
+            offset += p.numel()
+
+
 class TinyCausalTransformer(nn.Module):
     """Minimal causal transformer predicting `0`-based `seq[0 .. T-1]` from `[anchor, seq[0 .. T-2]]`."""
 
@@ -118,14 +185,7 @@ class TinyCausalTransformer(nn.Module):
             self.blocks = nn.ModuleList(_CausalBlock(cfg) for _ in range(cfg.n_layers))
             self.ln_f = nn.LayerNorm(cfg.d_model)
             self.unembed = nn.Linear(cfg.d_model, cfg.v_nom, bias=False)
-            for name, p in self.named_parameters():
-                if "ln" in name:
-                    continue
-                if p.dim() > 1:
-                    nn.init.normal_(p, std=cfg.init_std)
-            if cfg.unembed_init_std is not None:
-                nn.init.normal_(self.unembed.weight, std=cfg.unembed_init_std)
-            nn.init.normal_(self.anchor, std=cfg.init_std)
+            _initialize_model_weights(self, cfg)
 
     def count_parameters(self) -> int:
         return sum(p.numel() for p in self.parameters())
