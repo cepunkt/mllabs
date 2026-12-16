@@ -84,4 +84,13 @@ Shared mathematical spaces, `0`-based indexing conventions, symbols, and gauge e
 
 ---
 
-*Hypotheses non fingo.*
+## Companion Repositories
+
+- **[cepunkt/mlpoking](https://github.com/cepunkt/mlpoking)** — Grounded systems mechanics of autoregressive models (`CC0-1.0`, `DOI: 10.5281/zenodo.24729502`).
+- **[cepunkt/mlworkshop](https://github.com/cepunkt/mlworkshop)** — Open mechanism investigations, pre-registered `[P]` horizon shapes, and explicit kill conditions (`CC0-1.0`).
+- **[cepunkt/natspace](https://github.com/cepunkt/natspace)** — Modular `nat`-space signal telemetry (`NatScope`, `NatPrism`, `NatPath`, `NatGate`) for open-weight and closed-API stacks (`Apache-2.0`).
+- **[cepunkt/mltripwire](https://github.com/cepunkt/mltripwire)** — Single-pass clinical confabulation tripwire, privacy-evicting Ashby twins, and `0`-vocabulary strip-chart readers (`Apache-2.0`).
+
+---
+
+*Ex hominibus, per machinam.*
