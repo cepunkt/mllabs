@@ -93,4 +93,6 @@ Shared mathematical spaces, `0`-based indexing conventions, symbols, and gauge e
 
 ---
 
+Mirrors: [`git.siglost.at/cepunkt/mllabs`](https://git.siglost.at/cepunkt/mllabs) · [`cgit.siglost.at/mllabs.git`](https://cgit.siglost.at/mllabs.git) · Contact: [`cepunkt@siglost.at`](mailto:cepunkt@siglost.at)
+
 *Ex hominibus, per machinam.*
